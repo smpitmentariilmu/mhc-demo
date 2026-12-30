@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta name="mhc-app-version" content="3.47.7">
+  <meta name="mhc-app-version" content="3.47.8">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mentari Holiday Challenge — SMP IT Mentari Ilmu Karawang</title>
@@ -646,6 +646,12 @@ body.h471-shell.h471-keyboard:not(.hc-login-active) #hc-app-shell{height:var(--h
 <style>
 #h477-support{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 16px;background:#6d28d9;color:#fff;flex-wrap:wrap}#h477-support strong,#h477-support small{display:block}#h477-support small{font-size:11px;color:#ede9fe;line-height:1.4}.h477-return{border:0;background:#fff;color:#5b21b6;border-radius:10px;padding:8px 12px;font-weight:700;font-size:12px;cursor:pointer}.h477-body{padding:16px;display:grid;gap:10px;overflow:auto}.h477-note{padding:12px;border-radius:10px;background:#f5f3ff;color:#5b21b6;font-size:12px}.h477-enter{background:#6d28d9!important;color:white!important}.h477-dialog [data-status]{font-size:12px;color:#b45309}.h477-dialog strong{font-size:15px}.h477-dialog textarea{resize:vertical}@media(max-width:600px){#h477-support{padding:7px 10px;gap:5px}#h477-support strong{font-size:12px}#h477-support small{font-size:10px}.h477-return{padding:6px 8px;font-size:11px}}@media print{#h477-support{display:none!important}}
 </style>
+<style id="h478-support-style">
+#h478-process{position:fixed;inset:0;margin:auto;padding:0;border:1px solid #e9e3f6;border-radius:22px;background:#fff;color:#17243a;width:min(420px,calc(100% - 28px));max-height:calc(100dvh - 32px);overflow:auto;box-shadow:0 24px 90px #130b3d55;font-family:inherit;text-align:center;overscroll-behavior:contain}
+#h478-process::backdrop{background:#0f172a99;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+#h478-process[open]{animation:h478-in .22s ease-out} .h478-card{padding:28px 24px;display:grid;gap:16px;justify-items:center}.h478-orbit{width:94px;height:94px;position:relative;display:grid;place-items:center;color:#fff}.h478-orbit:before,.h478-orbit:after{content:'';position:absolute;inset:0;border:3px solid #ede9fe;border-top-color:#7c3aed;border-right-color:#a78bfa;border-radius:50%;animation:h478-spin 1.25s linear infinite}.h478-orbit:after{inset:8px;border:2px dashed #ddd6fe;animation:h478-spin 5s linear infinite reverse}.h478-symbol{display:grid;place-items:center;width:56px;height:56px;border-radius:19px;background:linear-gradient(145deg,#8b5cf6,#6d28d9);box-shadow:0 8px 24px #7c3aed45}.h478-symbol svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.h478-card h2{font-size:19px;font-weight:750;line-height:1.35;margin:0;color:#17243a}.h478-card p{font-size:13px;line-height:1.6;margin:0;color:#64748b}.h478-person{width:100%;padding:12px;background:#f8fafc;border:1px solid #e9eef4;border-radius:12px;text-align:left;overflow-wrap:anywhere}.h478-person small{display:block;color:#64748b;font-size:11px}.h478-person strong{font-size:13px;display:block;color:#334155}.h478-stage{width:100%;border-radius:11px;background:#f5f3ff;padding:11px 12px;color:#5b21b6;font-size:12px;font-weight:600;text-align:left}.h478-track{width:100%;height:5px;border-radius:10px;background:#ede9fe;overflow:hidden}.h478-track:before{content:'';display:block;width:38%;height:100%;background:linear-gradient(90deg,#c4b5fd,#7c3aed);border-radius:10px;animation:h478-slide 1.55s ease-in-out infinite}.h478-footnote{font-size:10px;color:#64748b;letter-spacing:.025em}.h478-actions{display:flex;flex-direction:column;gap:8px;width:100%}.h478-actions[hidden],#h478-process [hidden]{display:none!important}.h478-actions button{border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font:inherit;font-size:13px;font-weight:650;background:white;color:#475569;cursor:pointer}.h478-actions button:first-child{background:#6d28d9;border-color:#6d28d9;color:#fff}.h478-actions button:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}#h478-process[data-error=true] .h478-orbit:before,#h478-process[data-error=true] .h478-orbit:after{animation:none;border-color:#fecaca}#h478-process[data-error=true] .h478-symbol{background:#dc2626;box-shadow:none}#h478-process[data-error=true] .h478-stage{background:#fff1f2;color:#991b1b}#h478-process[data-error=true] .h478-track{display:none}.h478-active{display:inline-flex!important;align-items:center;gap:6px;color:#dcfce7!important}.h478-active:before{content:'';width:6px;height:6px;border-radius:50%;background:#86efac}
+@keyframes h478-spin{to{transform:rotate(360deg)}}@keyframes h478-slide{0%{transform:translateX(-110%)}100%{transform:translateX(370%)}}@keyframes h478-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}@media(max-width:480px){.h478-card{padding:22px 18px;gap:12px}.h478-orbit{width:82px;height:82px}.h478-card h2{font-size:17px}}@media(prefers-reduced-motion:reduce){#h478-process[open],.h478-orbit:before,.h478-orbit:after,.h478-track:before{animation:none}}@media print{#h478-process{display:none!important}}
+</style>
 </head>
 <body class="hc-login-active font-sans antialiased text-slate-800 selection:bg-emerald-200 selection:text-emerald-950">
 
@@ -684,7 +690,7 @@ body.h471-shell.h471-keyboard:not(.hc-login-active) #hc-app-shell{height:var(--h
           <button class="hc-btn hc25-submit" type="submit"><span>Masuk ke akun</span><i data-lucide="arrow-right"></i></button>
         </form>
         
-        <footer class="hc25-login-footer">MENTARI Holiday Challenge <span>·</span> V3.47.7 Full Online</footer><button id="mhc47-login-update" type="button" class="h47-login-update" onclick="app.maintenance47()">Pemeliharaan &amp; Pembaruan Aplikasi</button>
+        <footer class="hc25-login-footer">MENTARI Holiday Challenge <span>·</span> V3.47.8 Full Online</footer><button id="mhc47-login-update" type="button" class="h47-login-update" onclick="app.maintenance47()">Pemeliharaan &amp; Pembaruan Aplikasi</button>
       </div>
     </main>
   </div>
@@ -957,7 +963,7 @@ function mhcDefaults33(d){d.birthday311??={enabled:true,admin:true,gtk:true,wali
     /* =====================================================================
        5. PROGRESS, STREAK & ACHIEVEMENT CALCULATORS
        ===================================================================== */
-    // V3.47.7 — render-scoped computation cache; discarded after every render.
+    // V3.47.8 — render-scoped computation cache; discarded after every render.
     let perf476=null;
     function perfGroup476(obj,key){
       if(!perf476||!obj||typeof obj!=='object')return null;
@@ -5443,7 +5449,7 @@ function mhcDefaults33(d){d.birthday311??={enabled:true,admin:true,gtk:true,wali
     app.exportConfirm26=function(){if(this.role==='murid')return;this.xlsx23('Konfirmasi_Orang_Tua',[['StudentID','Nama','Jenis','Tanggal','Status','Waktu Konfirmasi'],...confirmRows26().map(x=>[x.r.studentId,x.s?.nama,x.kind,x.r.date||'',x.r.parentConfirmation26?.confirmedAt?'Terkonfirmasi':'Belum ada',x.r.parentConfirmation26?.confirmedAt||''])])};
     const render26=app.renderCurrentView;app.renderCurrentView=function(){if(this.role==='admin'&&['folder26','tahsin26'].includes(this.currentView)||this.currentView==='confirm26'&&this.getNavItems().some(x=>x.id==='confirm26')){document.getElementById('main-content').innerHTML=this.currentView==='folder26'?this.viewFolder26():this.currentView==='tahsin26'?this.viewMaterials26():this.viewConfirm26();this.refreshIcons()}else render26.call(this);const f=document.getElementById('daily-journal-form');if(f&&!f.querySelector('#h26-materials'))f.insertAdjacentHTML('beforeend',`<datalist id="h26-materials">${settings26().materials.map(x=>`<option value="${esc(x)}">`).join('')}</datalist>`);if(this.role==='murid'&&this.currentView==='daily'&&f)initPads26(f)};
     // Header controls, keyboard-friendly sidebar and mobile drawer.
-    const navKey26=()=> 'mentari_hc_sidebar47_3.47.7_'+(app.account?.username||app.role||'demo');
+    const navKey26=()=> 'mentari_hc_sidebar47_3.47.8_'+(app.account?.username||app.role||'demo');
     app.applySidebar26=function(){let mode='normal';try{mode=localStorage.getItem(navKey26())||'normal'}catch{}if(!['normal','compact','hidden'].includes(mode))mode='normal';const shell=document.getElementById('hc-app-shell');shell.dataset.side26=mode;const b=document.getElementById('h26-side-toggle');if(b){const mobile=innerWidth<(this.role==='murid'?1200:1024),open=shell.classList.contains('h26-drawer');b.title=mobile?(open?'Tutup menu':'Buka menu'):mode==='normal'?'Ringkas sidebar':mode==='compact'?'Sembunyikan sidebar':'Tampilkan sidebar';b.setAttribute('aria-label',b.title);b.setAttribute('aria-expanded',String(mobile?open:mode!=='hidden'));b.innerHTML=`<i data-lucide="${mobile?'menu':mode==='hidden'?'panel-left-open':'panel-left-close'}"></i>`}this.refreshIcons()};
     app.toggleSidebar26=function(){const shell=document.getElementById('hc-app-shell');if(innerWidth<(this.role==='murid'?1200:1024))shell.classList.toggle('h26-drawer');else{const m=shell.dataset.side26,next=m==='normal'?'compact':m==='compact'?'hidden':'normal';try{localStorage.setItem(navKey26(),next)}catch{}shell.dataset.side26=next}this.applySidebar26()};
     app.closeSidebar26=function(){document.getElementById('hc-app-shell').classList.remove('h26-drawer');this.applySidebar26()};
@@ -6020,7 +6026,7 @@ const close327=app.closeModal;app.closeModal=function(...args){cleanup327();retu
       catch(e){if(e.code&&!['WRITE_UNCERTAIN','SERVER_ERROR'].includes(e.code))pendingRequest=null;toast35.call(app,e.message+(pendingRequest?' Periksa status transaksi sebelum mengulang.':''),'error');return false;}
       finally{busy35(false);status35();}
     }
-    // V3.47.7: a pending journal belongs to one account/program/date, not the whole form.
+    // V3.47.8: a pending journal belongs to one account/program/date, not the whole form.
     const journalPending472=new Map();
     const journalKey472=(obj,program=onlineBase?.activeProgramId)=>JSON.stringify([app.account?.id,program,obj.studentId,obj.date]);
     const uncertain472=e=>!e.code||['WRITE_UNCERTAIN','SERVER_ERROR','SESSION_CHANGED','SESSION','BUSY'].includes(e.code);
@@ -6294,7 +6300,7 @@ const close327=app.closeModal;app.closeModal=function(...args){cleanup327();retu
     app.saveVlogV2=async function(e){e.preventDefault();const form=e.target;if(!form?.isConnected||this.role!=='murid'||!onlineToken||!onlineBase||videoJob41||onlineBusy||pendingRequest||form._saving42)return false;if(!this.checkDate(this.currentDate())||!form.reportValidity())return false;const cfg=videoConfig41(),sid=this.activeStudentId,old=onlineBase.vlog[sid]||null,managed=managedVlog42(old),fd=new FormData(form),method=modeVlog42(form),file=method==='upload'?form.querySelector('[name=videoFile41]')?.files?.[0]:null,url=String(fd.get('driveUrl')||'').trim(),m=Number(fd.get('durationMinutes')),sec=Number(fd.get('durationRemainder')),n=m*60+sec;let effective=method;if(method==='url'&&!url&&managed&&!cfg.enabled)effective='upload';const fail=x=>{this.showToast(x,'warning');return false;};if(fd.get('durationMinutes')===''||fd.get('durationRemainder')===''||!Number.isInteger(m)||m<0||!Number.isInteger(sec)||sec<0||sec>59||n<1||n>86400)return fail('Isi durasi video dalam menit dan detik yang valid.');if(effective==='upload'){if(file&&!cfg.enabled)return fail('Unggah video sedang dinonaktifkan.');if(!file&&!managed)return fail('Pilih file video terlebih dahulu.');if(file&&(file.size<12||file.size>cfg.maxMB*1048576||!cfg.formats.includes(fileMime41(file))))return fail('Ukuran atau format video tidak sesuai pengaturan.');}else if(!cfg.links||!urlVlog42(url))return fail('Masukkan tautan Google Drive atau YouTube yang valid.');const data=formStudent36(e,'vlog',this.currentDate(),'Family_Vlog','VLG-'+sid,old);if(!data)return false;delete data.videoFile41;delete data.durationMinutes;delete data.durationRemainder;data.submissionMethod=effective;data.durationSeconds=n;data.duration=durationText42(n);data.driveUrl=effective==='url'?url:!file?old.driveUrl:'';if(!String(data.title||'').trim()||!String(data.description||'').trim()||!String(data.bestMoment||'').trim()||!data.consentConfirmed)return fail('Lengkapi judul, deskripsi, momen terbaik dan persetujuan keluarga.');form._saving42=true;let job=null,controls=[],transferBusy=false;try{if(file){const prior=form._video41;job=prior?.file===file?prior:{id:globalThis.crypto?.randomUUID?.()||uid('VIDEO'),file,form,offset:0,token:onlineToken};job.cancelled=false;videoJob41=job;onlineBusy=true;transferBusy=true;controls=[...form.querySelectorAll('input,select,textarea,button')].filter(x=>!x.matches('[data-cancel42]')).map(x=>[x,x.disabled]);controls.forEach(([x])=>x.disabled=true);progress42(job,'Menyiapkan unggahan');if(prior&&prior.file!==file){await apiRequest('videoCancel41',{uploadId:prior.id},job.token);form._video41=null;}form._video41=job;if(job.cancelled)throw Error('Unggahan dibatalkan.');data.videoUpload41=await transfer42(job,fileMime41(file));}if(job?.cancelled||!form.isConnected||job&&job.token!==onlineToken)return false;videoJob41=null;if(transferBusy){onlineBusy=false;transferBusy=false;}controls.forEach(([x,d])=>x.disabled=d);controls=[];const ok=await command35('saveFamilyVlog',{expected:old,data},'Menyimpan Family Vlog');if(ok)form._video41=null;return ok;}catch(err){if(job?.cancelled){try{await apiRequest('videoCancel41',{uploadId:job.id},job.token);form._video41=null;}catch(ignore){}progress42(job,'Unggahan dibatalkan');}else{if(job)progress42(job,'Unggahan tertunda — coba simpan kembali');this.showToast(err.message||'Video belum dapat diunggah.','error');}return false;}finally{if(videoJob41===job)videoJob41=null;if(transferBusy)onlineBusy=false;controls.forEach(([x,d])=>x.disabled=d);form._saving42=false;if(form.isConnected)this.vlogMode42(form);}};
     app.saveFolder26=function(e){e.preventDefault();if(this.role!=='admin')return false;const f=new FormData(e.target),data=Object.fromEntries(f);if(data.videoEnabled41==='no')data.videoLinks41='yes';data.videoFormats41=f.getAll('videoFormat41').join(',');delete data.videoFormat41;return command35('updateFolder38',{data},'Menyimpan Pengaturan');};
     // The legacy page-specific renderers remain intact; navigation no longer traverses six wrappers.
-    app.navigate=function(view,skip=true){if(!this.account||videoJob41||onlineBusy)return false;if(onlineTxn?.dirty){onlineTxn.ui.push(()=>this.navigate(view,skip));return true;}if(pendingRequest&&this.role!=='murid'){toast35.call(this,'Periksa transaksi sebelumnya.','warning');return false;}if(blocked316(sys316().maintenance)){apply316();return false;}const items=this.getNavItems();if(view==='resetcache311'&&items.some(x=>x.id===view))return this.resetCache311();if(!items.some(x=>x.id===view))view=items.find(x=>x.id===this.getDefaultViewForRole())?.id||items[0]?.id;if(!view)return false;if(this.role==='murid'&&!this.confirmJournalLeave())return false;const main=document.getElementById('main-content'),title=document.getElementById('header-page-title'),sub=document.getElementById('header-page-subtitle'),modal=document.getElementById('modal-backdrop');if(!main||!title||!sub){console.error('Navigation shell unavailable',view);return false;}if(modal&&!modal.classList.contains('hidden')&&modal.querySelector('form[data-h39-dirty]')&&!window.confirm('Tutup formulir yang belum disimpan?'))return false;const run=()=>{page316.clear();h39hydrateEpoch++;if(this.prayerEdit)this.closePrayerPopup();document.querySelectorAll('dialog[open]').forEach(d=>d.close());if(this.currentView!==view){this.filter23={};this.targetQuery23='';}this.journalPage=null;this.editModes.daily=false;this.closeModal();this.destroyCharts();cleanSelect41(main);this.currentView=view;this.masterQuery='';this.renderChrome();title.textContent=items.find(i=>i.id===view)?.label||'Holiday Challenge';sub.textContent='MENTARI Holiday Challenge';this.renderCurrentView();this.closeSidebar26();restoreScroll471(0);return true;};return onlineTxn?run():run35('navigate',run,this,[]);};
+    app.navigate=function(view,skip=true){if(!this.account||videoJob41||onlineBusy)return false;if(onlineTxn?.dirty){onlineTxn.ui.push(()=>this.navigate(view,skip));return true;}if(pendingRequest&&this.role!=='murid'){toast35.call(this,'Periksa transaksi sebelumnya.','warning');return false;}if(blocked316(sys316().maintenance)){apply316();return false;}const items=this.getNavItems();if(view==='resetcache311'&&items.some(x=>x.id===view))return this.resetCache311();if(!items.some(x=>x.id===view))view=items.find(x=>x.id===this.getDefaultViewForRole())?.id||items[0]?.id;if(!view)return false;if(this.role==='murid'&&!this.confirmJournalLeave())return false;const main=document.getElementById('main-content'),title=document.getElementById('header-page-title'),sub=document.getElementById('header-page-subtitle'),modal=document.getElementById('modal-backdrop');if(!main||!title||!sub){console.error('Navigation shell unavailable',view);return false;}if(modal&&!modal.classList.contains('hidden')&&modal.querySelector('form[data-h39-dirty]')&&!window.confirm('Tutup formulir yang belum disimpan?'))return false;const run=()=>{page316.clear();h39hydrateEpoch++;if(this.prayerEdit)this.closePrayerPopup();document.querySelectorAll('dialog[open]:not(#h478-process)').forEach(d=>d.close());if(this.currentView!==view){this.filter23={};this.targetQuery23='';}this.journalPage=null;this.editModes.daily=false;this.closeModal();this.destroyCharts();cleanSelect41(main);this.currentView=view;this.masterQuery='';this.renderChrome();title.textContent=items.find(i=>i.id===view)?.label||'Holiday Challenge';sub.textContent='MENTARI Holiday Challenge';this.renderCurrentView();this.closeSidebar26();restoreScroll471(0);return true;};return onlineTxn?run():run35('navigate',run,this,[]);};
 
     app.videoSettingsMode42=function(form){const a=form?.querySelector('[name=videoEnabled41]'),b=form?.querySelector('[name=videoLinks41]');if(!a||!b)return;if(a.value==='no')b.value='yes';b.disabled=a.value==='no';};
 
@@ -6333,7 +6339,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     app.search44=function(q){const f=document.getElementById('p44-form');q=q.toLowerCase();f?.querySelectorAll('[data-perm-row44]').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(q));f?.querySelectorAll('.p44-group').forEach(g=>g.hidden=![...g.querySelectorAll('[data-perm-row44]')].some(r=>!r.hidden));};
     app.selectMenus44=function(on){document.querySelectorAll('#p44-form [data-menu44]').forEach(e=>{e.checked=on;this.menuToggle44(e)});};
     app.mode44=function(){const f=document.getElementById('p44-form'),custom=f.querySelector('[name=mode]').value==='custom';f.querySelector('#p44-editor').hidden=!custom;f.querySelector('#p44-default').hidden=custom;};
-    // V3.47.7: verify the actual live backend without rehydrating the database or discarding form input.
+    // V3.47.8: verify the actual live backend without rehydrating the database or discarding form input.
     function registrySignature463(rows){
       if(!Array.isArray(rows))return null;
       const seen=new Set(),out=[];
@@ -6349,8 +6355,8 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
       const ok=signature===registryLocal463;
       return {ok,version,count:rows.length,signature,message:ok?'Katalog menu dan aksi sinkron.':[['Menu tidak tersedia',missing],['Menu tambahan',extra],['Aksi berbeda',changed]].filter(x=>x[1].length).map(x=>x[0]+': '+x[1].join(', ')).join(' · ')||'Kontrak hak akses berbeda.'};
     }
-    function registryPanel463(){return `<div data-registry463 class="rounded-xl border border-slate-200 p-3 space-y-2" aria-live="polite"><div class="flex flex-wrap justify-between gap-2 items-center"><b class="text-sm">Sinkronisasi Katalog Menu</b><button type="button" data-registry-refresh463 class="hc-btn hc-alt" onclick="app.registrySync463(this)">Sinkronisasi Ulang</button></div><p data-registry-meta463 class="text-xs text-slate-500">Frontend V3.47.7 · ${menuRegistry462.length} menu · Backend belum diperiksa</p><p data-registry-status463 class="text-xs text-slate-600">Memeriksa katalog backend...</p></div>`;}
-    function registryStatus463(f,result){if(!f?.isConnected)return;const meta=f.querySelector('[data-registry-meta463]'),msg=f.querySelector('[data-registry-status463]'),btn=f.querySelector('[data-registry-refresh463]');if(meta)meta.textContent='Frontend V3.47.7 · '+menuRegistry462.length+' menu · Backend '+(result.version||'belum diperiksa')+(Number.isInteger(result.count)?' · '+result.count+' menu':'');if(msg){msg.textContent=result.message;msg.className='text-xs '+(result.ok?'text-emerald-700':result.loading?'text-slate-600':'text-rose-700');}if(btn)btn.disabled=!!result.loading;}
+    function registryPanel463(){return `<div data-registry463 class="rounded-xl border border-slate-200 p-3 space-y-2" aria-live="polite"><div class="flex flex-wrap justify-between gap-2 items-center"><b class="text-sm">Sinkronisasi Katalog Menu</b><button type="button" data-registry-refresh463 class="hc-btn hc-alt" onclick="app.registrySync463(this)">Sinkronisasi Ulang</button></div><p data-registry-meta463 class="text-xs text-slate-500">Frontend V3.47.8 · ${menuRegistry462.length} menu · Backend belum diperiksa</p><p data-registry-status463 class="text-xs text-slate-600">Memeriksa katalog backend...</p></div>`;}
+    function registryStatus463(f,result){if(!f?.isConnected)return;const meta=f.querySelector('[data-registry-meta463]'),msg=f.querySelector('[data-registry-status463]'),btn=f.querySelector('[data-registry-refresh463]');if(meta)meta.textContent='Frontend V3.47.8 · '+menuRegistry462.length+' menu · Backend '+(result.version||'belum diperiksa')+(Number.isInteger(result.count)?' · '+result.count+' menu':'');if(msg){msg.textContent=result.message;msg.className='text-xs '+(result.ok?'text-emerald-700':result.loading?'text-slate-600':'text-rose-700');}if(btn)btn.disabled=!!result.loading;}
     async function refreshRegistry463(f){
       if(!f?.isConnected||app.role!=='admin'||!onlineToken)return {ok:false,message:'Sesi administrator tidak tersedia.'};
       if(registryPending463.has(f))return registryPending463.get(f);
@@ -6436,7 +6442,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     const detailOld45=app.masterDetail44;app.masterDetail44=function(m,id){return master44[m]?this.detail45(master44[m],id):detailOld45.call(this,m,id);};
     function exportConfig45(k,fmt){const config=app.db.config?.export45?.[menu45(k)]?.[fmt],base={fields:defaultFields45[k],scope:'filtered',paper:'A4',orientation:k==='students'?'landscape':'auto',school:true,date:true,pages:true};return {...base,...(config&&typeof config==='object'?config:{}),fields:Array.isArray(config?.fields)?config.fields:base.fields};}
     function permittedColumns45(k,fields){const available=new Set(['_no',...fieldList45(k)]);return [...new Set((Array.isArray(fields)?fields:[]).filter(f=>available.has(f)))];}
-    function preference45(k,fmt){try{const raw=sessionStorage.getItem('mhc47-export:3.47.7:'+app.account?.id+':'+k+':'+fmt);return raw?JSON.parse(raw):null;}catch(e){return null;}}
+    function preference45(k,fmt){try{const raw=sessionStorage.getItem('mhc47-export:3.47.8:'+app.account?.id+':'+k+':'+fmt);return raw?JSON.parse(raw):null;}catch(e){return null;}}
     function exportRows45(k,scope){const all=data45(k);return scope==='all'?all:scope==='selected'?all.filter(r=>(app.selected23?.[k]||[]).includes(r.id)):filtered45(k);}
     function settingsOptions45(k,fmt,c,all,global=false){return `<div class="x45-fields"><div class="h23-tools"><input class="hc-input" placeholder="Cari kolom..." oninput="app.searchExport45(this)"><button type="button" class="hc-btn hc-alt" onclick="app.pickExportFields45(this,'all','${k}','${fmt}',${global})">Pilih Semua</button><button type="button" class="hc-btn hc-alt" onclick="app.pickExportFields45(this,'default','${k}','${fmt}',${global})">Reset Default</button><button type="button" class="hc-btn hc-alt" onclick="app.pickExportFields45(this,'none','${k}','${fmt}',${global})">Kosongkan</button></div><div class="x45-grid">${all.map(f=>`<label data-export-field45 class="flex gap-2 items-center"><input type="checkbox" name="fields" value="${esc(f)}" ${c.fields.includes(f)?'checked':''} onchange="app.updateExportSummary45(this.form)">${esc(label45(k,f))}</label>`).join('')}</div></div>${fmt==='pdf'?`<div class="m330-grid">${field('Ukuran kertas',`<select class="hc-input" name="paper">${opt44(c.paper,[['A4','A4'],['F4','F4'],['Legal','Legal'],['A3','A3']])}</select>`)}${field('Orientasi',`<select class="hc-input" name="orientation">${opt44(c.orientation,[['auto','Otomatis'],['landscape','Landscape'],['portrait','Portrait']])}</select>`)}</div><div class="p44-actions">${[['school','Kop sekolah'],['date','Tanggal cetak'],['pages','Nomor halaman']].map(([x,n])=>`<label class="flex gap-2 items-center"><input type="checkbox" name="${x}" ${c[x]!==false?'checked':''}>${n}</label>`).join('')}</div>`:''}`;}
     app.searchExport45=function(el){const q=el.value.toLowerCase();el.closest('.x45-fields').querySelectorAll('[data-export-field45]').forEach(x=>x.hidden=!x.textContent.toLowerCase().includes(q));};
@@ -6453,7 +6459,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     function writeExcel45(k,columns,rows){if(!window.XLSX)throw Error('Library Excel belum tersedia. Coba muat ulang halaman.');const name=cfg330(k)[0],head=columns.map(f=>label45(k,f)),aoa=[head,...rows],sheet=XLSX.utils.aoa_to_sheet(aoa);sheet['!cols']=head.map((v,j)=>({wch:Math.min(55,Math.max(11,v.length+3,...rows.slice(0,250).map(r=>String(r[j]??'').length+2)))}));sheet['!autofilter']={ref:XLSX.utils.encode_range({s:{r:0,c:0},e:{r:rows.length,c:head.length-1}})};const w=XLSX.utils.book_new();XLSX.utils.book_append_sheet(w,sheet,name);XLSX.writeFile(w,name+'.xlsx',{compression:true});}
     function writePdf45(k,columns,rows,c,summary){if(!window.jspdf?.jsPDF)throw Error('Library PDF belum tersedia. Coba muat ulang halaman.');const orient=c.orientation==='auto'?(columns.length>6?'landscape':'portrait'):c.orientation==='portrait'?'portrait':'landscape',paper=c.paper==='F4'?[210,330]:['A4','A3','Legal'].includes(c.paper)?c.paper.toLowerCase():'a4',doc=new window.jspdf.jsPDF({orientation:orient,unit:'mm',format:paper,compress:true});if(typeof doc.autoTable!=='function')throw Error('Library tabel PDF belum tersedia.');const title=masterMeta[k].title.toUpperCase(),school=String(app.db.school?.nama||'SMP IT Mentari Ilmu Karawang'),pageWidth=doc.internal.pageSize.getWidth(),pageHeight=doc.internal.pageSize.getHeight(),top=c.school?34:25;const widths={};if(k==='students'&&columns.length<=9){for(let i=0;i<columns.length;i++){const f=columns[i];if(f==='_no')widths[i]={cellWidth:9,halign:'center'};else if(f==='gender')widths[i]={cellWidth:18,halign:'center'};else if(f==='birthDate')widths[i]={cellWidth:25};else if(['nipd','nisn'].includes(f))widths[i]={cellWidth:26};}}doc.autoTable({head:[columns.map(f=>label45(k,f))],body:rows,startY:top,margin:{top,bottom:14,left:10,right:10},showHead:'everyPage',styles:{font:'helvetica',fontSize:columns.length>12?7.5:9,cellPadding:1.8,overflow:'linebreak',lineColor:[210,220,215],lineWidth:.1},headStyles:{fillColor:[20,83,45],textColor:[255,255,255]},alternateRowStyles:{fillColor:[246,249,247]},columnStyles:orient==='landscape'?widths:{},horizontalPageBreak:columns.length>12,rowPageBreak:'avoid',didDrawPage:()=>{doc.setTextColor(20,83,45);doc.setFontSize(12);if(c.school){doc.text(school,pageWidth/2,9,{align:'center',maxWidth:pageWidth-20});doc.setFontSize(8);doc.text('MENTARI Holiday Challenge',pageWidth/2,14,{align:'center'});doc.setDrawColor(20,83,45);doc.line(10,17,pageWidth-10,17);}doc.setFontSize(11);doc.text(title,pageWidth/2,c.school?22:10,{align:'center'});doc.setFontSize(8);doc.setTextColor(60,70,65);doc.text(summary.slice(0,180),10,c.school?28:16,{maxWidth:pageWidth-20});if(c.date)doc.text('Tanggal cetak: '+new Date().toLocaleDateString('id-ID'),10,pageHeight-7);}});if(c.pages){const n=doc.internal.getNumberOfPages();for(let i=1;i<=n;i++){doc.setPage(i);doc.setFontSize(8);doc.setTextColor(60,70,65);doc.text('Halaman '+i+' / '+n,pageWidth-10,pageHeight-7,{align:'right'});}}doc.save(cfg330(k)[0]+'.pdf');}
     function pausePaint45(){return new Promise(resolve=>setTimeout(resolve,0));}
-    async function executeExport45(k,fmt,c,close=false){if(!isMaster45(k)||!['pdf','excel'].includes(fmt)||!allowed45(k,'export_'+fmt)||!onlineToken||onlineBusy||exportBusy45||pendingRequest)return;const token=onlineToken,columns=orderedColumns45(k,fmt,c),fields=columns.filter(f=>f!=='_no'),scope=['all','selected','filtered'].includes(c.scope)?c.scope:'filtered',localRows=exportRows45(k,scope);if(!fields.length||!localRows.length)return app.showToast('Pilih minimal satu kolom data dan baris yang tersedia.','warning');const omitted=(c.fields||[]).filter(f=>!columns.includes(f)).length;exportBusy45=true;busy35(true,'Menyiapkan '+fmt.toUpperCase(),'Menyusun data sesuai pilihan dan hak akses.');let usedServer=false;try{await pausePaint45();if(token!==onlineToken||!allowed45(k,'export_'+fmt))throw Error('Sesi atau hak akses berubah.');let source=localRows,ctx=makeContext45(k);const freshness=exportToken45===token&&Date.now()-exportVerified45<=120000,hasAll=app.role==='admin'||fields.every(f=>localRows.every(r=>Object.hasOwn(r,f)));if(!freshness||!hasAll){busy35(true,'Menyiapkan '+fmt.toUpperCase(),'Memeriksa ulang izin dan mengambil tabel terkait.');const d=await apiRequest('exportMaster45',{menu:menu45(k),format:fmt,fields,ids:scope==='all'?null:localRows.map(r=>String(r.id))},token);if(!Array.isArray(d?.rows)||!Array.isArray(d?.fields)||fields.some(f=>!d.fields.includes(f)))throw Error('Kolom export berubah. Muat ulang data.');source=d.rows;ctx={classes:new Map(),teachers:new Map(),accounts:null,counts:null};usedServer=true;}if(!source.length)throw Error('Tidak ada data dalam cakupan akses.');if(token!==onlineToken||!allowed45(k,'export_'+fmt))throw Error('Sesi atau hak akses berubah.');const rows=source.map((r,i)=>columns.map(f=>exportValue45(k,f,r,i,ctx))),filter=app.masterFilter330[k]||{},summary=(scope==='filtered'?'Hasil filter'+(filter.q?' · Pencarian: '+filter.q:'')+(filter.grade?' · Tingkat '+format45(k,'jenjang',filter.grade):'')+(filter.classId?' · Kelas: '+(classOptions45(k).find(x=>x.id===filter.classId)?.nama||'terpilih'):'')+(filter.status?' · '+filter.status:''):scope==='selected'?'Data terpilih':'Seluruh data yang diizinkan')+' · Total '+rows.length+' data';busy35(true,'Membuat file '+fmt.toUpperCase(),'Menyusun '+rows.length+' baris · '+columns.length+' kolom.');await pausePaint45();if(token!==onlineToken)throw Error('Sesi berubah.');if(fmt==='excel')writeExcel45(k,columns,rows);else writePdf45(k,columns,rows,c,summary);if(c.remember&&c.mode==='custom'){try{sessionStorage.setItem('mhc47-export:3.47.7:'+app.account.id+':'+k+':'+fmt,JSON.stringify({...c,fields:columns}));}catch(e){}}if(close){onlineBusy=false;app.closeModal();}app.showToast('Export selesai. '+rows.length+' data'+(omitted?' · '+omitted+' kolom dibatasi izin.':'.'),'success');if(!usedServer)apiRequest('auditExport45',{menu:menu45(k),format:fmt,fields,count:rows.length},token).catch(e=>console.warn('Audit export lokal belum tercatat:',e.code||e.name));}catch(e){app.showToast(e.message||'Export gagal.','error');}finally{exportBusy45=false;busy35(false);}}
+    async function executeExport45(k,fmt,c,close=false){if(!isMaster45(k)||!['pdf','excel'].includes(fmt)||!allowed45(k,'export_'+fmt)||!onlineToken||onlineBusy||exportBusy45||pendingRequest)return;const token=onlineToken,columns=orderedColumns45(k,fmt,c),fields=columns.filter(f=>f!=='_no'),scope=['all','selected','filtered'].includes(c.scope)?c.scope:'filtered',localRows=exportRows45(k,scope);if(!fields.length||!localRows.length)return app.showToast('Pilih minimal satu kolom data dan baris yang tersedia.','warning');const omitted=(c.fields||[]).filter(f=>!columns.includes(f)).length;exportBusy45=true;busy35(true,'Menyiapkan '+fmt.toUpperCase(),'Menyusun data sesuai pilihan dan hak akses.');let usedServer=false;try{await pausePaint45();if(token!==onlineToken||!allowed45(k,'export_'+fmt))throw Error('Sesi atau hak akses berubah.');let source=localRows,ctx=makeContext45(k);const freshness=exportToken45===token&&Date.now()-exportVerified45<=120000,hasAll=app.role==='admin'||fields.every(f=>localRows.every(r=>Object.hasOwn(r,f)));if(!freshness||!hasAll){busy35(true,'Menyiapkan '+fmt.toUpperCase(),'Memeriksa ulang izin dan mengambil tabel terkait.');const d=await apiRequest('exportMaster45',{menu:menu45(k),format:fmt,fields,ids:scope==='all'?null:localRows.map(r=>String(r.id))},token);if(!Array.isArray(d?.rows)||!Array.isArray(d?.fields)||fields.some(f=>!d.fields.includes(f)))throw Error('Kolom export berubah. Muat ulang data.');source=d.rows;ctx={classes:new Map(),teachers:new Map(),accounts:null,counts:null};usedServer=true;}if(!source.length)throw Error('Tidak ada data dalam cakupan akses.');if(token!==onlineToken||!allowed45(k,'export_'+fmt))throw Error('Sesi atau hak akses berubah.');const rows=source.map((r,i)=>columns.map(f=>exportValue45(k,f,r,i,ctx))),filter=app.masterFilter330[k]||{},summary=(scope==='filtered'?'Hasil filter'+(filter.q?' · Pencarian: '+filter.q:'')+(filter.grade?' · Tingkat '+format45(k,'jenjang',filter.grade):'')+(filter.classId?' · Kelas: '+(classOptions45(k).find(x=>x.id===filter.classId)?.nama||'terpilih'):'')+(filter.status?' · '+filter.status:''):scope==='selected'?'Data terpilih':'Seluruh data yang diizinkan')+' · Total '+rows.length+' data';busy35(true,'Membuat file '+fmt.toUpperCase(),'Menyusun '+rows.length+' baris · '+columns.length+' kolom.');await pausePaint45();if(token!==onlineToken)throw Error('Sesi berubah.');if(fmt==='excel')writeExcel45(k,columns,rows);else writePdf45(k,columns,rows,c,summary);if(c.remember&&c.mode==='custom'){try{sessionStorage.setItem('mhc47-export:3.47.8:'+app.account.id+':'+k+':'+fmt,JSON.stringify({...c,fields:columns}));}catch(e){}}if(close){onlineBusy=false;app.closeModal();}app.showToast('Export selesai. '+rows.length+' data'+(omitted?' · '+omitted+' kolom dibatasi izin.':'.'),'success');if(!usedServer)apiRequest('auditExport45',{menu:menu45(k),format:fmt,fields,count:rows.length},token).catch(e=>console.warn('Audit export lokal belum tercatat:',e.code||e.name));}catch(e){app.showToast(e.message||'Export gagal.','error');}finally{exportBusy45=false;busy35(false);}}
     // Keep compatibility with existing master buttons and existing import templates.
     const exportStdOld45=app.exportStandard330;app.exportStandard330=function(k){return isMaster45(k)?this.exportModal45(k,'excel'):exportStdOld45.call(this,k);};
     const exportModalOld45=app.exportModal23;app.exportModal23=function(k,format){return isMaster45(k)&&['excel','pdf'].includes(format)?this.exportModal45(k,format):exportModalOld45.call(this,k,format);};
@@ -6464,7 +6470,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     const runExportOld45=app.runExport44;app.runExport44=function(e,m,fmt){if(!master44[m])return runExportOld45.call(this,e,m,fmt);e.preventDefault();const k=master44[m];return executeExport45(k,fmt,{...exportConfig45(k,fmt),mode:'default',scope:new FormData(e.target).get('scope')||'filtered'},true);};
 
 
-    /* V3.47.7 — Smart Monitoring & Flexible Report Generator. No new data tables. */
+    /* V3.47.8 — Smart Monitoring & Flexible Report Generator. No new data tables. */
     const reminderStatus46={complete:{label:'Lengkap',color:'#10b981',ink:'#064e3b',mark:'L'},draft:{label:'Draft',color:'#fbbf24',ink:'#78350f',mark:'D'},dispensation:{label:'Dispensasi',color:'#8b5cf6',ink:'#ffffff',mark:'I'},pending:{label:'Menunggu Verifikasi',color:'#fdba74',ink:'#7c2d12',mark:'V'},empty:{label:'Kosong',color:'#ffe4e6',ink:'#9f1239',mark:'K'},future:{label:'Belum Tiba',color:'#f1f5f9',ink:'#475569',mark:'–'}};
     const statusKeys46=Object.keys(reminderStatus46);
     const reminderMenu462=()=>app.currentView==='reminder46'?'reminder46':'wk-students';
@@ -6481,7 +6487,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     let reminderSession46='',reminderHistory46=[],reminderJob46=null,reminderBuild46=0;
     function resetReminder46(){if(reminderSession46!==onlineToken){reminderSession46=onlineToken;reminderHistory46=[];disposeReminder46();}}
     function disposeReminder46(){reminderBuild46++;if(reminderJob46)for(const p of reminderJob46.pages||[])if(p.url)URL.revokeObjectURL(p.url);reminderJob46=null;}
-    // V3.47.7: read-only scoped data. Never treat a failed read as an empty class.
+    // V3.47.8: read-only scoped data. Never treat a failed read as an empty class.
     function reminderDataError473(field){const e=Error('Data monitoring belum siap. Klik Pratinjau kembali untuk memuat data terbaru.');e.code='REMINDER_DATA';e.field=field;return e;}
     function validateReminderData473(db){
       const map=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
@@ -6570,7 +6576,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     app.reminderChanged46=function(e){disposeReminder46();if(e?.target?.name==='type'){const f=reminderForm46();if(f)f.elements.split.value=list461(e.target.value)?'auto':'single';}updateForm461();const r=document.getElementById('reminder46-result');if(r)r.innerHTML='';const n=document.getElementById('reminder46-note');if(n)n.textContent='Konfigurasi berubah. Buat pratinjau kembali.';};
     function reminderError473(err,stage){
       // No raw student records, token or request bodies are written to console.
-      console.error('[MHC 3.47.7] Reminder '+stage,{code:err?.code||err?.name||'ERROR',field:err?.field||'',stack:err?.stack});
+      console.error('[MHC 3.47.8] Reminder '+stage,{code:err?.code||err?.name||'ERROR',field:err?.field||'',stack:err?.stack});
       if(err?.code==='REMINDER_DATA'||err instanceof TypeError){exportVerified45=0;return 'Data monitoring belum dapat diproses. Klik Pratinjau kembali. Konfigurasi tetap tersedia.';}
       if(err?.code==='SESSION'||err?.code==='SESSION_CHANGED')return 'Sesi telah berakhir atau berubah. Silakan masuk kembali.';
       if(err?.code==='FORBIDDEN')return 'Hak akses rekap tidak tersedia. Hubungi administrator.';
@@ -6613,8 +6619,8 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     const navigateReminder46=app.navigate;app.navigate=function(...args){disposeReminder46();return navigateReminder46.apply(this,args);};
     const logoutReminder46=app.logout;app.logout=function(...args){const t=onlineToken,r=logoutReminder46.apply(this,args);if(t!==onlineToken)resetReminder46();return r;};
 
-    /* V3.47.7 — application maintenance, origin-safe cache cleanup, release detection. */
-    const APP_VERSION47='3.47.7', CACHE_VERSION47='3.47.7';
+    /* V3.47.8 — application maintenance, origin-safe cache cleanup, release detection. */
+    const APP_VERSION47='3.47.8', CACHE_VERSION47='3.47.8';
     const maintenance47={backend:null,manifest:null,checkedAt:0,checking:null,busy:false,errors:[],registry:null};
     const version47=v=>/^\d+(?:\.\d+){1,3}$/.test(String(v||''))?String(v):'';
     function compareVersion47(a,b){const x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]||0)-(y[i]||0);if(d)return Math.sign(d);}return 0;}
@@ -6652,7 +6658,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     const init47=app.init;app.init=function(...a){const r=init47.apply(this,a);try{const prev=localStorage.getItem('mentari_hc_version47');if(prev!==CACHE_VERSION47){for(const name of ['localStorage','sessionStorage']){const st=window[name];for(const k of Object.keys(st))if(ownedKey47(k,false))st.removeItem(k);}localStorage.setItem('mentari_hc_version47',CACHE_VERSION47);}}catch{}paintRelease47();void checkRelease47(false);setInterval(()=>{if(!document.hidden&&!workBusy47()&&!maintenance47.busy)void checkRelease47(false);},300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!workBusy47()&&!maintenance47.busy&&Date.now()-maintenance47.checkedAt>60000)void checkRelease47(false);});return r;};
 
 
-    // V3.47.7: role-aware mobile navigation, independent content viewport and announcement inbox.
+    // V3.47.8: role-aware mobile navigation, independent content viewport and announcement inbox.
     const navAdmin471=[['admin-dashboard','Beranda','house','#15803d'],['master-students','Murid','graduation-cap','#2563eb'],['admin-monitoring','Monitoring Murid','grid-3x3','#0891b2'],['reminder46','Reminder Center','calendar-clock','#7c3aed']];
     function footerItems471(role,allowed){
       const items=role==='admin'?navAdmin471:[['wk-dashboard','Beranda','house','#15803d'],allowed.has('wk-students')?['wk-students','Monitoring Murid','users-round','#2563eb']:['master-students','Murid','graduation-cap','#2563eb'],['reminder46','Reminder Center','calendar-clock','#7c3aed'],['birthday311','Birthday','cake','#db2777']];
@@ -6700,7 +6706,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     const init471=app.init;app.init=function(...a){const r=init471.apply(this,a);layout471();if(typeof ResizeObserver!=='undefined'){const bar=document.getElementById('mobile-bottom-nav');if(bar)new ResizeObserver(layout471).observe(bar);}setInterval(()=>{if(!document.hidden&&app.account)paintBadges471();},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){layout471();paintBadges471();}});return r;};
 
 
-    // V3.47.7 — explicit save feedback and journal-only recovery.
+    // V3.47.8 — explicit save feedback and journal-only recovery.
     const saveEntry472=app.saveJournalRecord;
     app.saveJournalRecord=function(status){
       if(!onlineToken||!onlineBase){journalFeedback472('Sesi berakhir. Masuk kembali setelah mengamankan isian.');return false;}
@@ -6727,7 +6733,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     const render472=app.renderCurrentView;app.renderCurrentView=function(...a){const r=render472.apply(this,a),f=document.getElementById('daily-journal-form'),pg=this.journalPage;if(f&&pg?.edit&&onlineBase){if(!f.dataset.journalForm472){f.dataset.journalForm472=globalThis.crypto?.randomUUID?.()||uid('FORM');f.dataset.journalRevision472=String(onlineBase.daily[pg.studentId+'_'+pg.date]?.revision38||0);}journalRecoveryButton472();}return r;};
     window.addEventListener('beforeunload',e=>{if(journalPending472.size||onlineBusy||app.journalPage?.dirty){e.preventDefault();e.returnValue='';}});
 
-    // V3.47.7 — explicit permissions and historical Tahsin catalog management.
+    // V3.47.8 — explicit permissions and historical Tahsin catalog management.
     app.selectActions474=function(btn,on){const row=btn.closest('[data-perm-row44]');if(!row||!row.querySelector('[data-menu44]').checked)return;row.querySelectorAll('[data-action44]').forEach(x=>{if(!on||x.dataset.action44!=='support_access')x.checked=on;});this.count44();};
     const schoolEditBase474=app.masterEdit44;
     app.masterEdit44=function(m,id){if(m!=='school')return schoolEditBase474.call(this,m,id);if(!can44(m,'edit'))return;const r=directory44(m)?.rows[0];if(!r)return;this.modal('Edit Profil Sekolah',`<form class="space-y-3" onsubmit="app.saveSchool474(event)">${['nama','npsn','alamat','website'].map(k=>field(({nama:'Nama sekolah',npsn:'NPSN',alamat:'Alamat',website:'Website'})[k],inp(k,r[k]||'','text',k==='nama'))).join('')}<p class="text-xs text-slate-500">Hanya informasi publik sekolah. Pengaturan lainnya khusus administrator.</p><button type="submit" class="hc-btn">Simpan</button></form>`);};
@@ -6773,7 +6779,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     // Display the recorded name even for a legacy journal that has no structured reading row.
     const journalHistoryBase474=app.viewJournalFormPage;
     app.viewJournalFormPage=function(page){const markup=journalHistoryBase474.call(this,page),saved=this.db.daily?.[page.studentId+'_'+page.date],record=page.edit?saved?.editDraft||saved:saved,rel=record?.religious;if(!rel?.materiTahsin)return markup;const temp=document.createElement('div');temp.innerHTML=markup;const f=temp.querySelector('#daily-journal-form');if(!f)return markup;const visible=[...f.querySelectorAll('.h34-value')].flatMap(el=>{try{return JSON.parse(el.value).map(x=>String(x.name||''));}catch{return [];}});const names=String(rel.materiTahsin).split(/\s*;\s*/).filter(Boolean);const missing=names.filter(n=>!visible.includes(n));if(missing.length){const host=f.querySelector('.h24-activity[data-kind="tahsin"]')||f.querySelector('#hc-journal-section-0');if(host){const note=document.createElement('div');note.className='h24-legacy';note.innerHTML='<b>Riwayat materi Tahsin</b><div>'+missing.map(n=>esc(n)).join(' · ')+'</div><small>Nama dari jurnal sebelumnya, bukan pilihan baru.</small>';host.append(note);}}return temp.innerHTML;};
-    // V3.47.7 — session-scoped Tahsin cache. Read-only; never hydrate the journal from this API.
+    // V3.47.8 — session-scoped Tahsin cache. Read-only; never hydrate the journal from this API.
     const TAHSIN_TTL475=120000, TAHSIN_RETRY475=30000;
     let tahsinCache475=null,tahsinDialog475=null;
     const tahsinScope475=()=>onlineToken&&app.role==='murid'&&app.account?.id&&app.db?.activeProgramId?JSON.stringify([onlineToken,app.account.id,app.db.activeProgramId]):'';
@@ -6823,7 +6829,7 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     };
 
 
-    /* V3.47.7 — monitoring paging and scoped diagnostics. */
+    /* V3.47.8 — monitoring paging and scoped diagnostics. */
     const pages476=new Map();let pageOwner476='';
     function page476(key,rows,filter){
       const owner=String(app.account?.id||'')+'|'+String(app.db.activeProgramId||'');
@@ -6851,56 +6857,73 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     };
 
 
-    /* V3.47.7 — direct, delegated troubleshooting view using the existing student UI.
+    /* V3.47.8 — direct, delegated troubleshooting view using the existing student UI.
        The local view marker is not a server login token. Never send a student write. */
     const supportFields477=['filters','masterFilter330','masterPage330','masterQuery','selected23','accountTab28','accountFilter28','filter23','targetQuery23','reportFilter30','confirmFilter26','selectedJournalDate'];
     const supportOrigin477=()=>({view:app.currentView,scroll:scrollPosition471(),values:Object.fromEntries(supportFields477.filter(k=>app[k]!==undefined).map(k=>[k,clone35(app[k])])),pages:clone35([...pages476]),owner:pageOwner476,state:clone35(state44)});
     function supportClearUi477(){
       onlineTxn=null;pendingRequest=null;
-      document.querySelectorAll('dialog[open]').forEach(d=>d.close());app.closeModal();app.destroyCharts();
+      document.querySelectorAll('dialog[open]:not(#h478-process)').forEach(d=>d.close());app.closeModal();app.destroyCharts();
       const main=document.getElementById('main-content');if(main){cleanSelect41(main);main.replaceChildren();}
       resetSignCache39();invalidateSync39();tahsinReset475();disposeReminder46();
       app.journalPage=null;app.prayerEdit=null;app.editModes={daily:false,vlog:false,reflection:false};pendingRequest=null;
     }
+    // Dedicated top-layer presentation reuses the global processing lock. A native dialog
+    // is necessary so processing is visible above the native confirmation dialog.
+    function supportProcess478(title,detail,person,stage){
+      let d=document.getElementById('h478-process');
+      if(!d){d=document.createElement('dialog');d.id='h478-process';d.setAttribute('aria-labelledby','h478-title');d.setAttribute('aria-describedby','h478-detail');d.innerHTML=`<div class="h478-card"><div class="h478-orbit" aria-hidden="true"><div class="h478-symbol"><svg viewBox="0 0 24 24"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div></div><h2 id="h478-title"></h2><p id="h478-detail"></p><div class="h478-person"><small>Akun siswa</small><strong data-person></strong></div><div data-stage class="h478-stage" role="status" aria-live="polite"></div><div class="h478-track" aria-hidden="true"></div><div class="h478-actions" hidden><button type="button" data-retry>Coba Lagi</button><button type="button" data-back>Tutup</button></div><small class="h478-footnote">MENTARI Holiday Challenge · Account Support</small></div>`;d.addEventListener('cancel',e=>e.preventDefault());document.body.append(d);}
+      d.dataset.error='false';d.setAttribute('aria-busy','true');d.querySelector('h2').textContent=title;d.querySelector('p').textContent=detail;d.querySelector('[data-person]').textContent=person||'Siswa terpilih';d.querySelector('[data-stage]').textContent=stage;d.querySelector('.h478-actions').hidden=true;
+      busy35(true,title,detail);const global=document.getElementById('h31-process');if(global)global.hidden=true;
+      if(!d.open)d.showModal();return d;
+    }
+    function supportStage478(d,stage){if(d?.isConnected)d.querySelector('[data-stage]').textContent=stage;}
+    function supportEndProcess478(d){if(d){if(d.open)d.close();d.remove();}}
+    function supportError478(d,title,detail,retry,back,backLabel='Tutup'){
+      if(!d?.isConnected)return;d.dataset.error='true';d.setAttribute('aria-busy','false');d.querySelector('h2').textContent=title;d.querySelector('p').textContent=detail;d.querySelector('[data-stage]').textContent='Proses belum selesai. Tidak ada perubahan pada jurnal siswa.';d.querySelector('.h478-actions').hidden=false;
+      const a=d.querySelector('[data-retry]'),b=d.querySelector('[data-back]');a.hidden=!retry;a.onclick=()=>{a.onclick=null;b.onclick=null;if(retry)retry();};b.textContent=backLabel;b.onclick=()=>{a.onclick=null;b.onclick=null;back();};(retry?a:b).focus();
+    }
+    function supportLease478(r){return r?.renewable===true&&Number.isFinite(r.expires)&&Number.isFinite(r.leaseMs)&&r.leaseMs>0&&r.leaseMs<=300000?r.leaseMs:0;}
     function supportBanner477(){
       let banner=document.getElementById('h477-support');if(!support477||support477.closing){banner?.remove();return;}
       const header=document.getElementById('header-page-title')?.closest('header');if(!header)return;
-      if(!banner){banner=document.createElement('section');banner.id='h477-support';banner.setAttribute('aria-label','Mode Bantuan Akun Siswa');banner.innerHTML='<div><strong>Mode Bantuan Akun Siswa</strong><small data-name></small><small data-expiry></small></div><button type="button" class="h477-return">Kembali ke akun asal</button>';banner.querySelector('button').onclick=()=>app.exitSupport477();header.append(banner);}
+      if(!banner){banner=document.createElement('section');banner.id='h477-support';banner.setAttribute('aria-label','Mode Bantuan Akun Siswa');banner.innerHTML='<div><strong>Mode Bantuan Akun Siswa</strong><small data-name></small><small class="h478-active" data-expiry></small></div><button type="button" class="h477-return">Kembali ke akun asal</button>';banner.querySelector('button').onclick=()=>app.exitSupport477();header.append(banner);}
       banner.querySelector('[data-name]').textContent=support477.student+' · '+support477.roleLabel+' · Simulasi, tanpa penyimpanan';
-      banner.querySelector('[data-expiry]').textContent='Sisa sesi '+Math.max(0,Math.ceil((support477.expires-Date.now())/60000))+' menit';
+      banner.querySelector('[data-expiry]').textContent='Sesi aktif · Diperbarui otomatis';
     }
     function supportValid477(){return support477&&!support477.closing&&Date.now()<support477.expires&&Date.now()<support477.verifiedUntil;}
     function supportBlocked477(){toast35.call(app,'Mode Bantuan: perubahan tidak disimpan ke akun siswa.','warning');return false;}
-    function supportSafeData477(r,sid){return r?.user?.role==='murid'&&r.user.refId===sid&&r.data?.students?.length===1&&r.data.students[0].id===sid&&typeof r.support?.handle==='string'&&Number.isFinite(r.support?.expires)&&r.support.expires>Date.now()&&r.support.expires<=Date.now()+16*60000;}
+    function supportSafeData477(r,sid){return r?.user?.role==='murid'&&r.user.refId===sid&&r.data?.students?.length===1&&r.data.students[0].id===sid&&typeof r.support?.handle==='string'&&supportLease478(r.support)>0;}
     app.openSupport477=function(sid,menu){
-      if(support477||!onlineToken||onlineBusy||onlineTxn||pendingRequest||journalPending472.size||videoJob41||!['admin','gtk','wali_kelas'].includes(this.role)||!can44(menu,'support_access'))return;
+      if(support477||document.querySelector('.h477-dialog[open],#h478-process[open]')||!onlineToken||onlineBusy||onlineTxn||pendingRequest||journalPending472.size||videoJob41||!['admin','gtk','wali_kelas'].includes(this.role)||!can44(menu,'support_access'))return;
       if(!['master-students','wk-students'].includes(menu))return;
       const token=onlineToken,actorId=this.account?.id;
       const s=this.db.students.find(x=>x.id===sid)||this.db.masterDirectory44?.['master-students']?.rows?.find(x=>x.id===sid);
       const dlg=document.createElement('dialog');dlg.className='h34-dialog h477-dialog';dlg.setAttribute('aria-label','Akses akun siswa');
-      dlg.innerHTML='<header><div><h2>Akses Akun Siswa</h2><p>Langsung buka tampilan siswa tanpa password siswa.</p></div><button type="button" data-close aria-label="Tutup">×</button></header><div class="h477-body"><strong data-student></strong><label for="h477-reason">Alasan bantuan (wajib)</label><select id="h477-reason" class="hc-input"><option value="Kendala penggunaan akun">Kendala penggunaan akun</option><option value="Kendala pengisian jurnal">Kendala pengisian jurnal</option><option value="Pemeriksaan tampilan atau fitur">Pemeriksaan tampilan atau fitur</option><option value="Lainnya">Lainnya</option></select><textarea class="hc-input" rows="2" maxlength="240" placeholder="Catatan singkat (opsional)"></textarea><p class="h477-note">Sesi bantuan berlaku maksimal 15 menit. Aktivitas dicatat atas nama petugas. Formulir dapat dicoba, tetapi tidak disimpan sebagai aktivitas siswa.</p><p data-status role="status"></p></div><footer><button type="button" class="hc-btn hc-alt" data-close>Batal</button><button type="button" class="hc-btn h477-enter" data-enter>Masuk Sekarang</button></footer>';
+      dlg.innerHTML='<header><div><h2>Akses Akun Siswa</h2><p>Langsung buka tampilan siswa tanpa password siswa.</p></div><button type="button" data-close aria-label="Tutup">×</button></header><div class="h477-body"><strong data-student></strong><label for="h477-reason">Alasan bantuan (wajib)</label><select id="h477-reason" class="hc-input"><option value="Kendala penggunaan akun">Kendala penggunaan akun</option><option value="Kendala pengisian jurnal">Kendala pengisian jurnal</option><option value="Pemeriksaan tampilan atau fitur">Pemeriksaan tampilan atau fitur</option><option value="Lainnya">Lainnya</option></select><textarea class="hc-input" rows="2" maxlength="240" placeholder="Catatan singkat (opsional)"></textarea><p class="h477-note">Sesi bantuan diperpanjang otomatis selama sesi petugas masih valid dan izin tetap berlaku. Aktivitas dicatat atas nama petugas. Formulir dapat dicoba, tetapi tidak disimpan sebagai aktivitas siswa.</p><p data-status role="status"></p></div><footer><button type="button" class="hc-btn hc-alt" data-close>Batal</button><button type="button" class="hc-btn h477-enter" data-enter>Masuk Sekarang</button></footer>';
       document.body.append(dlg);dlg.querySelector('[data-student]').textContent=(s?.nama||'Siswa terpilih')+(s?.kelas?' · '+s.kelas:'');dlg.querySelectorAll('[data-close]').forEach(x=>x.onclick=()=>dlg.close());dlg.addEventListener('close',()=>dlg.remove(),{once:true});
       const go=dlg.querySelector('[data-enter]'),status=dlg.querySelector('[data-status]');
       go.onclick=async()=>{
         if(!dlg.open||support477||onlineToken!==token||this.account?.id!==actorId||onlineBusy||onlineTxn||pendingRequest||journalPending472.size||videoJob41)return;
         const category=dlg.querySelector('select').value,note=dlg.querySelector('textarea').value.trim(),reason=category+(note?' — '+note:'');if(category==='Lainnya'&&!note){status.textContent='Tuliskan alasan bantuan.';return;}
-        const origin=supportOrigin477(),role=this.role;go.disabled=true;dlg.querySelectorAll('[data-close]').forEach(b=>b.disabled=true);const stop=e=>e.preventDefault();dlg.addEventListener('cancel',stop);status.textContent='Menyiapkan sesi bantuan...';
-        let handle='';try{
-          // Keep the original session unchanged until a scoped server response is validated.
-          busy35(true,'Membuka Mode Bantuan','Memeriksa izin petugas dan akun siswa.');
+        const origin=supportOrigin477(),role=this.role,person=dlg.querySelector('[data-student]').textContent;go.disabled=true;dlg.querySelectorAll('[data-close]').forEach(b=>b.disabled=true);const stop=e=>e.preventDefault();dlg.addEventListener('cancel',stop);status.textContent='';
+        let handle='',process=null,keepError=false;try{
+          process=supportProcess478('Menyiapkan Sesi Bantuan','Sistem sedang menyiapkan akses akun siswa secara aman.',person,'Memeriksa izin petugas, akun dan cakupan siswa…');
           const r=await apiRequest('supportStart477',{studentId:sid,menu,reason},token);handle=r?.support?.handle||'';
-          if(token!==onlineToken||!dlg.isConnected||!supportSafeData477(r,sid))throw Error('Sesi bantuan tidak valid.');
+          if(token!==onlineToken||!dlg.isConnected||!supportSafeData477(r,sid))throw Error('Sesi bantuan tidak valid. Pastikan backend V3.47.8 sudah dideploy.');
+          supportStage478(process,'Sesi terverifikasi. Membuka dashboard siswa…');
           dlg.close();clearInterval(h39syncTimer);supportClearUi477();
-          support477={parentToken:token,actorId,origin,handle,expires:r.support.expires,verifiedUntil:Date.now()+90000,student:r.data.students[0].nama||'Siswa',roleLabel:role==='admin'?'Administrator':role==='wali_kelas'?'Wali Kelas':'GTK',checking:false,closing:false,nextCheck:Date.now()+45000};
-          // Deliberately not a token recognized by any ordinary authentication endpoint.
+          support477={parentToken:token,actorId,origin,handle,expires:Date.now()+supportLease478(r.support),verifiedUntil:Date.now()+90000,student:r.data.students[0].nama||'Siswa',person,roleLabel:role==='admin'?'Administrator':role==='wali_kelas'?'Wali Kelas':'GTK',checking:false,closing:false,nextCheck:Date.now()+45000};
+          // Deliberately not a token recognized by ordinary authentication endpoints.
           onlineToken='support-view:'+handle;onlineBase=null;resetReminder46();hydrate35(r);
           this.activeTeacherId='';this.editModes={daily:false,vlog:false,reflection:false};this.resetFilters(false);this.clampSelectedJournalDate();this.syncSchoolBrand();
-          session316.clear();page316.clear();busy35(false);this.navigate('dashboard',true);supportBanner477();apply316();
+          session316.clear();page316.clear();busy35(false);if(this.navigate('dashboard',true)===false)throw Error('Dashboard siswa belum siap.');supportBanner477();apply316();
         }catch(e){
-          if(support477){busy35(false);await this.exitSupport477(true);return;}
+          if(support477){supportEndProcess478(process);busy35(false);await this.exitSupport477(true);return;}
           if(handle&&onlineToken===token)void apiRequest('supportClose477',{handle},token).catch(()=>{});
-          if(dlg.isConnected){status.textContent=e.message||'Gagal membuka Mode Bantuan.';go.disabled=false;dlg.querySelectorAll('[data-close]').forEach(b=>b.disabled=false);}else toast35.call(app,'Gagal membuka Mode Bantuan.','error');
-        }finally{dlg.removeEventListener('cancel',stop);if(!support477?.closing)busy35(false);}
+          if(dlg.isConnected&&dlg.open&&process?.isConnected){keepError=true;supportError478(process,'Gagal Menyiapkan Sesi Bantuan',e.message||'Koneksi ke server terganggu.',()=>{supportEndProcess478(process);busy35(false);go.click();},()=>{supportEndProcess478(process);busy35(false);},'Kembali ke konfirmasi');}
+          else toast35.call(app,e.message||'Gagal membuka Mode Bantuan.','error');
+        }finally{dlg.removeEventListener('cancel',stop);if(dlg.isConnected){go.disabled=false;dlg.querySelectorAll('[data-close]').forEach(b=>b.disabled=false);}if(!keepError)supportEndProcess478(process);if(!support477?.closing)busy35(false);}
       };dlg.showModal();
     };
     const supportNav477=app.getNavItems;app.getNavItems=function(){const list=supportNav477.call(this);return support477?list.filter(i=>!['messages319','birthday311','resetcache311','cache311','student-report30'].includes(i.id)):list;};
@@ -6910,32 +6933,45 @@ function default44(u){const base=app.db.permissions[u.role]||[],menus=[...new Se
     app.exitSupport477=async function(force=false){
       const x=support477;if(!x||x.closing||(!force&&onlineBusy))return false;
       if(!force&&this.journalPage?.dirty&&!window.confirm('Akhiri Mode Bantuan? Isian percobaan akan dibuang.'))return false;
-      x.closing=true;busy35(true,'Kembali ke Akun Asal','Menutup sesi bantuan dan memeriksa kembali izin petugas.');
-      // Keep all ordinary APIs blocked until the parent account is revalidated.
-      try{
-        supportClearUi477();document.getElementById('h477-support')?.remove();
-        const r=await apiTransport477('supportClose477',{handle:x.handle},x.parentToken,45000);
-        if(r?.user?.id!==x.actorId||!['admin','gtk','wali_kelas'].includes(r.user.role)||!r.data)throw Error('Sesi petugas tidak tersedia.');
-        onlineToken=x.parentToken;support477=null;hydrate35(r);this.activeStudentId='';session316.clear();page316.clear();
-        const origin=x.origin;this.currentView=origin.view;for(const [k,v] of Object.entries(origin.values))this[k]=clone35(v);
-        for(const k of Object.keys(state44))delete state44[k];Object.assign(state44,origin.state);pages476.clear();for(const [k,v] of origin.pages)pages476.set(k,v);pageOwner476=origin.owner;
-        this.syncSchoolBrand();busy35(false);const allowed=this.getNavItems().some(i=>i.id===origin.view);this.navigate(allowed?origin.view:this.getDefaultViewForRole(),true);
-        if(allowed){this.masterQuery=origin.values.masterQuery||'';this.filter23=origin.values.filter23||{};this.targetQuery23=origin.values.targetQuery23||'';this.renderCurrentView();restoreScroll471(origin.scroll);}
-        startSync39();syncIndicator39();apply316();toast35.call(this,'Mode Bantuan berakhir.','success');
-      }catch(e){
-        // No stale student or staff snapshot after failed revalidation. Require normal login.
-        support477=null;onlineToken=x.parentToken;onlineBase=null;onlineTxn=null;pendingRequest=null;document.getElementById('h477-support')?.remove();document.getElementById('main-content')?.replaceChildren();this.journalPage=null;this.editModes={daily:false,vlog:false,reflection:false};busy35(false);supportLogout477.call(this);toast35.call(this,'Sesi petugas perlu diverifikasi kembali. Silakan masuk.','warning');
-      }finally{busy35(false);}
-      return true;
+      x.closing=true;const self=this;
+      const process=supportProcess478('Kembali ke Akun Asal','Mengakhiri sesi bantuan dan memulihkan halaman sebelumnya.',x.person||x.student,'Memeriksa kembali sesi petugas…');
+      const requireLogin=()=>{
+        support477=null;onlineToken=x.parentToken;onlineBase=null;onlineTxn=null;pendingRequest=null;document.getElementById('h477-support')?.remove();document.getElementById('main-content')?.replaceChildren();self.journalPage=null;self.editModes={daily:false,vlog:false,reflection:false};busy35(false);supportEndProcess478(process);supportLogout477.call(self);toast35.call(self,'Sesi petugas perlu diverifikasi kembali. Silakan masuk.','warning');
+      };
+      // Hide student data immediately. On a network failure keep the view blocked and
+      // allow retry with the same parent token; never restore a stale staff snapshot.
+      const restore=async()=>{
+        if(support477!==x)return false;
+        supportProcess478('Kembali ke Akun Asal','Mengakhiri sesi bantuan dan memulihkan halaman sebelumnya.',x.person||x.student,'Memeriksa kembali sesi petugas…');
+        try{
+          supportClearUi477();document.getElementById('h477-support')?.remove();
+          const r=await apiTransport477('supportClose477',{handle:x.handle},x.parentToken,45000);
+          if(r?.user?.id!==x.actorId||!['admin','gtk','wali_kelas'].includes(r.user.role)||!r.data){const e=Error('Sesi petugas tidak tersedia.');e.code='SESSION';throw e;}
+          supportStage478(process,'Sesi petugas terverifikasi. Memulihkan halaman, filter dan pencarian…');
+          onlineToken=x.parentToken;support477=null;hydrate35(r);self.activeStudentId='';session316.clear();page316.clear();
+          const origin=x.origin;self.currentView=origin.view;for(const [k,v] of Object.entries(origin.values))self[k]=clone35(v);
+          for(const k of Object.keys(state44))delete state44[k];Object.assign(state44,origin.state);pages476.clear();for(const [k,v] of origin.pages)pages476.set(k,v);pageOwner476=origin.owner;
+          self.syncSchoolBrand();busy35(false);const allowed=self.getNavItems().some(i=>i.id===origin.view);self.navigate(allowed?origin.view:self.getDefaultViewForRole(),true);
+          if(allowed){self.masterQuery=origin.values.masterQuery||'';self.filter23=origin.values.filter23||{};self.targetQuery23=origin.values.targetQuery23||'';self.renderCurrentView();restoreScroll471(origin.scroll);}
+          startSync39();syncIndicator39();apply316();supportEndProcess478(process);toast35.call(self,'Mode Bantuan berakhir.','success');return true;
+        }catch(e){
+          if(support477!==x||['SESSION','FORBIDDEN','SESSION_CHANGED'].includes(e?.code)){requireLogin();return false;}
+          supportError478(process,'Belum Dapat Kembali ke Akun Asal',e.message||'Koneksi ke server terganggu.',()=>void restore(),requireLogin,'Masuk ulang');return false;
+        }finally{busy35(false);}
+      };
+      return restore();
     };
     async function supportCheck477(){
       const x=support477;if(!x||x.closing)return;
       if(Date.now()>=x.expires||Date.now()>=x.verifiedUntil){await app.exitSupport477(true);return;}
-      supportBanner477();if(x.checking||Date.now()<(x.nextCheck||0)||document.hidden)return;
+      if(x.checking||Date.now()<(x.nextCheck||0)||document.hidden)return;
       x.checking=true;x.nextCheck=Date.now()+45000;
-      try{const r=await apiTransport477('supportCheck477',{handle:x.handle},x.parentToken,25000);if(support477===x&&!x.closing){if(r?.ok!==true||r.expires!==x.expires)throw Error('Sesi bantuan berubah.');x.verifiedUntil=Math.min(x.expires,Date.now()+90000);}}
-      catch(e){if(support477===x&&!x.closing)await app.exitSupport477(true);}
-      finally{x.checking=false;}
+      try{
+        const r=await apiTransport477('supportCheck477',{handle:x.handle},x.parentToken,25000);
+        if(support477===x&&!x.closing){const lease=supportLease478(r);if(r?.ok!==true||!lease){const e=Error('Sesi bantuan tidak valid.');e.code='SESSION';throw e;}x.expires=Date.now()+lease;x.verifiedUntil=Date.now()+90000;x.nextCheck=Date.now()+45000;}
+      }catch(e){
+        if(support477===x&&!x.closing){if(['SESSION','FORBIDDEN','SESSION_CHANGED'].includes(e?.code)||Date.now()>=x.verifiedUntil||Date.now()>=x.expires)await app.exitSupport477(true);else x.nextCheck=Date.now()+5000;}
+      }finally{x.checking=false;}
     }
     setInterval(()=>{if(support477)void supportCheck477();},1000);
     document.addEventListener('visibilitychange',()=>{if(support477&&!document.hidden){support477.nextCheck=0;void supportCheck477();}});
